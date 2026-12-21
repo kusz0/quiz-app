@@ -48,5 +48,95 @@
     "options": ["FETCH", "SELECT", "GET", "PULL"],
     "correctIndex": 1,
     "explanation": "Do odczytu rekordów w SQL używa się polecenia SELECT."
+  },
+  {
+    "id": "net-2",
+    "category": "Sieci",
+    "difficulty": "medium",
+    "question": "Ile adresów hostów można przydzielić w podsieci IPv4 z maską /26?",
+    "options": ["30", "62", "64", "126"],
+    "correctIndex": 1,
+    "explanation": "Maska /26 zostawia 6 bitów na hosty: 2^6 = 64 adresy, minus adres sieci i rozgłoszeniowy, czyli 62."
+  },
+  {
+    "id": "net-3",
+    "category": "Sieci",
+    "difficulty": "hard",
+    "question": "Który protokół routingu służy do wymiany tras między systemami autonomicznymi w Internecie?",
+    "options": ["OSPF", "RIP", "BGP", "EIGRP"],
+    "correctIndex": 2,
+    "explanation": "BGP jest protokołem zewnętrznym (EGP) łączącym systemy autonomiczne. OSPF, RIP i EIGRP działają wewnątrz jednego systemu."
+  },
+  {
+    "id": "web-2",
+    "category": "Web",
+    "difficulty": "medium",
+    "question": "Która metoda HTTP jest z definicji idempotentna?",
+    "options": ["POST", "PUT", "PATCH", "CONNECT"],
+    "correctIndex": 1,
+    "explanation": "Wielokrotne wysłanie tego samego żądania PUT daje ten sam stan zasobu. POST, PATCH i CONNECT nie dają takiej gwarancji."
+  },
+  {
+    "id": "web-3",
+    "category": "Web",
+    "difficulty": "hard",
+    "question": "Który selektor CSS ma najwyższą specyficzność?",
+    "options": [".menu .item.active", "#nav a", "ul li a:hover", ":where(#nav) .item"],
+    "correctIndex": 1,
+    "explanation": "#nav a ma specyficzność (1,0,1). Selektor :where() zawsze wnosi zero, więc zawarty w nim identyfikator się nie liczy."
+  },
+  {
+    "id": "js-2",
+    "category": "JavaScript",
+    "difficulty": "easy",
+    "question": "Które słowo kluczowe deklaruje zmienną, do której nie można ponownie przypisać wartości?",
+    "options": ["var", "let", "const", "static"],
+    "correctIndex": 2,
+    "explanation": "const blokuje ponowne przypisanie, ale nie zamraża zawartości obiektu ani tablicy."
+  },
+  {
+    "id": "js-3",
+    "category": "JavaScript",
+    "difficulty": "hard",
+    "question": "W jakiej kolejności wypisze liczby kod: setTimeout(() => console.log(1), 0); Promise.resolve().then(() => console.log(2)); console.log(3);",
+    "options": ["1, 2, 3", "3, 1, 2", "2, 3, 1", "3, 2, 1"],
+    "correctIndex": 3,
+    "explanation": "Najpierw wykonuje się kod synchroniczny (3), potem mikrozadania z Promise (2), a na końcu makrozadanie setTimeout (1)."
+  },
+  {
+    "id": "sec-2",
+    "category": "Cyberbezpieczeństwo",
+    "difficulty": "easy",
+    "question": "Jak nazywa się podszywanie się pod zaufaną instytucję w celu wyłudzenia danych?",
+    "options": ["Phishing", "Sniffing", "Brute force", "Defragmentacja"],
+    "correctIndex": 0,
+    "explanation": "Phishing wykorzystuje fałszywe wiadomości lub strony, aby skłonić ofiarę do podania danych."
+  },
+  {
+    "id": "sec-3",
+    "category": "Cyberbezpieczeństwo",
+    "difficulty": "hard",
+    "question": "Który atrybut ciasteczka uniemożliwia jego odczyt przez JavaScript?",
+    "options": ["Secure", "HttpOnly", "SameSite", "Path"],
+    "correctIndex": 1,
+    "explanation": "HttpOnly ukrywa ciasteczko przed document.cookie, co ogranicza kradzież sesji przez XSS. Secure wymusza jedynie przesyłanie przez HTTPS."
+  },
+  {
+    "id": "db-2",
+    "category": "Bazy danych",
+    "difficulty": "medium",
+    "question": "Które złączenie zwróci wszystkie wiersze z lewej tabeli, nawet bez dopasowania w prawej?",
+    "options": ["INNER JOIN", "RIGHT JOIN", "LEFT JOIN", "CROSS JOIN"],
+    "correctIndex": 2,
+    "explanation": "LEFT JOIN zachowuje wszystkie wiersze lewej tabeli, a brakujące kolumny prawej uzupełnia wartością NULL."
+  },
+  {
+    "id": "db-3",
+    "category": "Bazy danych",
+    "difficulty": "hard",
+    "question": "Który poziom izolacji transakcji w standardzie SQL jako jedyny wyklucza odczyty fantomowe?",
+    "options": ["READ UNCOMMITTED", "READ COMMITTED", "REPEATABLE READ", "SERIALIZABLE"],
+    "correctIndex": 3,
+    "explanation": "Według standardu SQL odczyty fantomowe wyklucza dopiero SERIALIZABLE, choć niektóre bazy ograniczają je już na niższych poziomach."
   }
 ]
