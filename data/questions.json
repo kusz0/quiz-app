@@ -1,0 +1,52 @@
+[
+  {
+    "id": "net-1",
+    "category": "Sieci",
+    "difficulty": "easy",
+    "question": "Który port jest domyślnie używany przez HTTPS?",
+    "options": ["22", "80", "443", "8080"],
+    "correctIndex": 2,
+    "explanation": "HTTPS korzysta domyślnie z portu TCP 443, a HTTP z 80."
+  },
+  {
+    "id": "web-1",
+    "category": "Web",
+    "difficulty": "easy",
+    "question": "Który kod statusu HTTP oznacza brak zasobu (Not Found)?",
+    "options": ["201", "301", "403", "404"],
+    "correctIndex": 3,
+    "explanation": "404 oznacza, że serwer nie znalazł żądanego zasobu."
+  },
+  {
+    "id": "js-1",
+    "category": "JavaScript",
+    "difficulty": "medium",
+    "question": "Co zwróci wyrażenie typeof null w JavaScript?",
+    "options": ["\"null\"", "\"undefined\"", "\"object\"", "\"number\""],
+    "correctIndex": 2,
+    "explanation": "To historyczny błąd JS — typeof null zwraca \"object\"."
+  },
+  {
+    "id": "sec-1",
+    "category": "Cyberbezpieczeństwo",
+    "difficulty": "medium",
+    "question": "Co najlepiej chroni hasła w bazie danych przed wyciekiem?",
+    "options": [
+      "Kodowanie Base64",
+      "Szyfrowanie odwracalne jednym kluczem",
+      "Haszowanie z solą (np. Argon2 lub bcrypt)",
+      "Odwrócenie znaków hasła"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hasła haszuje się wolnymi funkcjami z unikalną solą (np. Argon2id, bcrypt)."
+  },
+  {
+    "id": "db-1",
+    "category": "Bazy danych",
+    "difficulty": "easy",
+    "question": "Które polecenie SQL służy do pobrania danych z tabeli?",
+    "options": ["FETCH", "SELECT", "GET", "PULL"],
+    "correctIndex": 1,
+    "explanation": "Do odczytu rekordów w SQL używa się polecenia SELECT."
+  }
+]
